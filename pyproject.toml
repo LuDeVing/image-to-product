@@ -1,0 +1,26 @@
+[project]
+name = "imagetoprod"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "google-genai",
+    "python-multipart",
+    "numpy",
+    "python-dotenv",
+    "faiss-cpu",
+    "pandas",
+]
+
+[project.optional-dependencies]
+open-images = [
+    "fiftyone",
+]
+
+[tool.setuptools]
+py-modules = ["main", "visual_search", "generate_embeddings", "build_catalog", "fetch_open_images", "export_sample_catalog", "similarity"]
+
+[build-system]
+requires = ["setuptools>=72"]
+build-backend = "setuptools.build_meta"

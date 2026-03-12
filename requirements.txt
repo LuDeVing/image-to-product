@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+google-genai
+python-multipart
+numpy
+python-dotenv
+faiss-cpu
+pandas
+fiftyone          # optional: only needed for fetch_open_images.py (installs PyTorch)
